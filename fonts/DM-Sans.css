@@ -1,0 +1,65 @@
+@font-face {
+    font-family: 'DM Sans 18pt';
+    src: url('DMSans18pt-Black.eot');
+    src: url('DMSans18pt-Black.eot?#iefix') format('embedded-opentype'),
+        url('DMSans18pt-Black.woff2') format('woff2'),
+        url('DMSans18pt-Black.woff') format('woff'),
+        url('DMSans18pt-Black.ttf') format('truetype'),
+        url('DMSans18pt-Black.svg#DMSans18pt-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DM Sans 18pt';
+    src: url('DMSans18pt-BoldItalic.eot');
+    src: url('DMSans18pt-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('DMSans18pt-BoldItalic.woff2') format('woff2'),
+        url('DMSans18pt-BoldItalic.woff') format('woff'),
+        url('DMSans18pt-BoldItalic.ttf') format('truetype'),
+        url('DMSans18pt-BoldItalic.svg#DMSans18pt-BoldItalic') format('svg');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DM Sans 18pt';
+    src: url('DMSans18pt-ExtraBold.eot');
+    src: url('DMSans18pt-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('DMSans18pt-ExtraBold.woff2') format('woff2'),
+        url('DMSans18pt-ExtraBold.woff') format('woff'),
+        url('DMSans18pt-ExtraBold.ttf') format('truetype'),
+        url('DMSans18pt-ExtraBold.svg#DMSans18pt-ExtraBold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DM Sans 18pt';
+    src: url('DMSans18pt-BlackItalic.eot');
+    src: url('DMSans18pt-BlackItalic.eot?#iefix') format('embedded-opentype'),
+        url('DMSans18pt-BlackItalic.woff2') format('woff2'),
+        url('DMSans18pt-BlackItalic.woff') format('woff'),
+        url('DMSans18pt-BlackItalic.ttf') format('truetype'),
+        url('DMSans18pt-BlackItalic.svg#DMSans18pt-BlackItalic') format('svg');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'DM Sans 18pt';
+    src: url('DMSans18pt-Bold.eot');
+    src: url('DMSans18pt-Bold.eot?#iefix') format('embedded-opentype'),
+        url('DMSans18pt-Bold.woff2') format('woff2'),
+        url('DMSans18pt-Bold.woff') format('woff'),
+        url('DMSans18pt-Bold.ttf') format('truetype'),
+        url('DMSans18pt-Bold.svg#DMSans18pt-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+

@@ -1,0 +1,104 @@
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('PlusJakartaSans-BoldItalic.eot');
+    src: url('PlusJakartaSans-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('PlusJakartaSans-BoldItalic.woff2') format('woff2'),
+        url('PlusJakartaSans-BoldItalic.woff') format('woff'),
+        url('PlusJakartaSans-BoldItalic.ttf') format('truetype'),
+        url('PlusJakartaSans-BoldItalic.svg#PlusJakartaSans-BoldItalic') format('svg');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('PlusJakartaSans-ExtraLight.eot');
+    src: url('PlusJakartaSans-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('PlusJakartaSans-ExtraLight.woff2') format('woff2'),
+        url('PlusJakartaSans-ExtraLight.woff') format('woff'),
+        url('PlusJakartaSans-ExtraLight.ttf') format('truetype'),
+        url('PlusJakartaSans-ExtraLight.svg#PlusJakartaSans-ExtraLight') format('svg');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('PlusJakartaSans-Light.eot');
+    src: url('PlusJakartaSans-Light.eot?#iefix') format('embedded-opentype'),
+        url('PlusJakartaSans-Light.woff2') format('woff2'),
+        url('PlusJakartaSans-Light.woff') format('woff'),
+        url('PlusJakartaSans-Light.ttf') format('truetype'),
+        url('PlusJakartaSans-Light.svg#PlusJakartaSans-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('PlusJakartaSans-Bold.eot');
+    src: url('PlusJakartaSans-Bold.eot?#iefix') format('embedded-opentype'),
+        url('PlusJakartaSans-Bold.woff2') format('woff2'),
+        url('PlusJakartaSans-Bold.woff') format('woff'),
+        url('PlusJakartaSans-Bold.ttf') format('truetype'),
+        url('PlusJakartaSans-Bold.svg#PlusJakartaSans-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('PlusJakartaSans-ExtraBoldItalic.eot');
+    src: url('PlusJakartaSans-ExtraBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('PlusJakartaSans-ExtraBoldItalic.woff2') format('woff2'),
+        url('PlusJakartaSans-ExtraBoldItalic.woff') format('woff'),
+        url('PlusJakartaSans-ExtraBoldItalic.ttf') format('truetype'),
+        url('PlusJakartaSans-ExtraBoldItalic.svg#PlusJakartaSans-ExtraBoldItalic') format('svg');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('PlusJakartaSans-ExtraBold.eot');
+    src: url('PlusJakartaSans-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('PlusJakartaSans-ExtraBold.woff2') format('woff2'),
+        url('PlusJakartaSans-ExtraBold.woff') format('woff'),
+        url('PlusJakartaSans-ExtraBold.ttf') format('truetype'),
+        url('PlusJakartaSans-ExtraBold.svg#PlusJakartaSans-ExtraBold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('PlusJakartaSans-ExtraLightItalic.eot');
+    src: url('PlusJakartaSans-ExtraLightItalic.eot?#iefix') format('embedded-opentype'),
+        url('PlusJakartaSans-ExtraLightItalic.woff2') format('woff2'),
+        url('PlusJakartaSans-ExtraLightItalic.woff') format('woff'),
+        url('PlusJakartaSans-ExtraLightItalic.ttf') format('truetype'),
+        url('PlusJakartaSans-ExtraLightItalic.svg#PlusJakartaSans-ExtraLightItalic') format('svg');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('PlusJakartaSans-Italic.eot');
+    src: url('PlusJakartaSans-Italic.eot?#iefix') format('embedded-opentype'),
+        url('PlusJakartaSans-Italic.woff2') format('woff2'),
+        url('PlusJakartaSans-Italic.woff') format('woff'),
+        url('PlusJakartaSans-Italic.ttf') format('truetype'),
+        url('PlusJakartaSans-Italic.svg#PlusJakartaSans-Italic') format('svg');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+

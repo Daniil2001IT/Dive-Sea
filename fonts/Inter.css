@@ -1,0 +1,65 @@
+@font-face {
+    font-family: 'Inter 18pt';
+    src: url('Inter18pt-ExtraBold.eot');
+    src: url('Inter18pt-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('Inter18pt-ExtraBold.woff2') format('woff2'),
+        url('Inter18pt-ExtraBold.woff') format('woff'),
+        url('Inter18pt-ExtraBold.ttf') format('truetype'),
+        url('Inter18pt-ExtraBold.svg#Inter18pt-ExtraBold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter 18pt';
+    src: url('Inter18pt-BlackItalic.eot');
+    src: url('Inter18pt-BlackItalic.eot?#iefix') format('embedded-opentype'),
+        url('Inter18pt-BlackItalic.woff2') format('woff2'),
+        url('Inter18pt-BlackItalic.woff') format('woff'),
+        url('Inter18pt-BlackItalic.ttf') format('truetype'),
+        url('Inter18pt-BlackItalic.svg#Inter18pt-BlackItalic') format('svg');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter 18pt';
+    src: url('Inter18pt-Black.eot');
+    src: url('Inter18pt-Black.eot?#iefix') format('embedded-opentype'),
+        url('Inter18pt-Black.woff2') format('woff2'),
+        url('Inter18pt-Black.woff') format('woff'),
+        url('Inter18pt-Black.ttf') format('truetype'),
+        url('Inter18pt-Black.svg#Inter18pt-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter 18pt';
+    src: url('Inter18pt-BoldItalic.eot');
+    src: url('Inter18pt-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('Inter18pt-BoldItalic.woff2') format('woff2'),
+        url('Inter18pt-BoldItalic.woff') format('woff'),
+        url('Inter18pt-BoldItalic.ttf') format('truetype'),
+        url('Inter18pt-BoldItalic.svg#Inter18pt-BoldItalic') format('svg');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter 18pt';
+    src: url('Inter18pt-Bold.eot');
+    src: url('Inter18pt-Bold.eot?#iefix') format('embedded-opentype'),
+        url('Inter18pt-Bold.woff2') format('woff2'),
+        url('Inter18pt-Bold.woff') format('woff'),
+        url('Inter18pt-Bold.ttf') format('truetype'),
+        url('Inter18pt-Bold.svg#Inter18pt-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+

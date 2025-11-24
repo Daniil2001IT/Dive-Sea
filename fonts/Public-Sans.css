@@ -1,0 +1,65 @@
+@font-face {
+    font-family: 'Public Sans';
+    src: url('PublicSans-ExtraBold.eot');
+    src: url('PublicSans-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('PublicSans-ExtraBold.woff2') format('woff2'),
+        url('PublicSans-ExtraBold.woff') format('woff'),
+        url('PublicSans-ExtraBold.ttf') format('truetype'),
+        url('PublicSans-ExtraBold.svg#PublicSans-ExtraBold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Public Sans';
+    src: url('PublicSans-BoldItalic.eot');
+    src: url('PublicSans-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('PublicSans-BoldItalic.woff2') format('woff2'),
+        url('PublicSans-BoldItalic.woff') format('woff'),
+        url('PublicSans-BoldItalic.ttf') format('truetype'),
+        url('PublicSans-BoldItalic.svg#PublicSans-BoldItalic') format('svg');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Public Sans';
+    src: url('PublicSans-Black.eot');
+    src: url('PublicSans-Black.eot?#iefix') format('embedded-opentype'),
+        url('PublicSans-Black.woff2') format('woff2'),
+        url('PublicSans-Black.woff') format('woff'),
+        url('PublicSans-Black.ttf') format('truetype'),
+        url('PublicSans-Black.svg#PublicSans-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Public Sans';
+    src: url('PublicSans-Bold.eot');
+    src: url('PublicSans-Bold.eot?#iefix') format('embedded-opentype'),
+        url('PublicSans-Bold.woff2') format('woff2'),
+        url('PublicSans-Bold.woff') format('woff'),
+        url('PublicSans-Bold.ttf') format('truetype'),
+        url('PublicSans-Bold.svg#PublicSans-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Public Sans';
+    src: url('PublicSans-BlackItalic.eot');
+    src: url('PublicSans-BlackItalic.eot?#iefix') format('embedded-opentype'),
+        url('PublicSans-BlackItalic.woff2') format('woff2'),
+        url('PublicSans-BlackItalic.woff') format('woff'),
+        url('PublicSans-BlackItalic.ttf') format('truetype'),
+        url('PublicSans-BlackItalic.svg#PublicSans-BlackItalic') format('svg');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+

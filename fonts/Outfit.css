@@ -1,0 +1,65 @@
+@font-face {
+    font-family: 'Outfit';
+    src: url('Outfit-Black.eot');
+    src: url('Outfit-Black.eot?#iefix') format('embedded-opentype'),
+        url('Outfit-Black.woff2') format('woff2'),
+        url('Outfit-Black.woff') format('woff'),
+        url('Outfit-Black.ttf') format('truetype'),
+        url('Outfit-Black.svg#Outfit-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Outfit';
+    src: url('Outfit-ExtraLight.eot');
+    src: url('Outfit-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('Outfit-ExtraLight.woff2') format('woff2'),
+        url('Outfit-ExtraLight.woff') format('woff'),
+        url('Outfit-ExtraLight.ttf') format('truetype'),
+        url('Outfit-ExtraLight.svg#Outfit-ExtraLight') format('svg');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Outfit';
+    src: url('Outfit-Light.eot');
+    src: url('Outfit-Light.eot?#iefix') format('embedded-opentype'),
+        url('Outfit-Light.woff2') format('woff2'),
+        url('Outfit-Light.woff') format('woff'),
+        url('Outfit-Light.ttf') format('truetype'),
+        url('Outfit-Light.svg#Outfit-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Outfit';
+    src: url('Outfit-ExtraBold.eot');
+    src: url('Outfit-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('Outfit-ExtraBold.woff2') format('woff2'),
+        url('Outfit-ExtraBold.woff') format('woff'),
+        url('Outfit-ExtraBold.ttf') format('truetype'),
+        url('Outfit-ExtraBold.svg#Outfit-ExtraBold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Outfit';
+    src: url('Outfit-Bold.eot');
+    src: url('Outfit-Bold.eot?#iefix') format('embedded-opentype'),
+        url('Outfit-Bold.woff2') format('woff2'),
+        url('Outfit-Bold.woff') format('woff'),
+        url('Outfit-Bold.ttf') format('truetype'),
+        url('Outfit-Bold.svg#Outfit-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
